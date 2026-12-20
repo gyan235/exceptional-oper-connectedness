@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this manuscript, please use the following citation."
+title: "Connectedness of Generic Oper Structures in Exceptional Type"
+authors:
+  - family-names: Kashyap
+    given-names: Rudrendra
+    affiliation: University of Pittsburgh
+version: "1.0"
+date-released: "2026-12-19"
+url: "https://github.com/gyan235/exceptional-oper-connectedness/releases/tag/v1.0"
+preferred-citation:
+  type: unpublished
+  title: "Connectedness of Generic Oper Structures in Exceptional Type"
+  authors:
+    - family-names: Kashyap
+      given-names: Rudrendra
+  year: 2026
+  month: 12
+  url: "https://github.com/gyan235/exceptional-oper-connectedness/releases/tag/v1.0"
